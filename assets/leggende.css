@@ -1,0 +1,100 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body, html {
+    height: 100%;
+    font-family: 'Playfair Display', serif;
+    overflow-x: hidden;
+    background-color: #FDFBF8;
+}
+
+.hero-wrapper {
+    position: relative;
+    width: 100%;
+}
+
+.container {
+    max-width: 1300px;
+    margin: 0 auto;
+    width: 90%;
+    padding: 0 20px;
+}
+
+.page-detail {
+    padding: 60px 0;
+    background-color: #fff;
+}
+
+.main-title {
+    text-align: center;
+    font-family: 'Playfair Display', serif;
+    font-size: 3rem;
+    font-style: italic;
+    color: #4A3728;
+    margin-bottom: 50px;
+    font-weight: 400;
+}
+
+.legend-item {
+    margin-bottom: 80px;
+}
+
+.text-description {
+    text-align: center;
+    font-family: 'Playfair Display', serif;
+    font-size: 2.2rem;
+    font-style: italic;
+    color: #634a31;
+    margin-bottom: 30px;
+    font-weight: 400;
+}
+
+.piazza.text-description {
+    text-align: left;
+    font-size: 1.1rem;
+    font-style: normal;
+    color: #444;
+    max-width: 900px;
+    margin: 0 auto 30px auto;
+}
+
+.main-image-box {
+    width: 80%;
+    max-width: 1000px;
+    margin: 0 auto 40px auto;
+    border-radius: 4px;
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+
+.main-image-box img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+/* Consistency Fix for Paragraphs and Lists */
+.text-description p, 
+.text-description ul {
+    font-family: Arial, sans-serif;
+    font-size: 1rem;
+    line-height: 1.7;
+    color: #333;
+    margin-bottom: 20px;
+}
+
+.text-description ul {
+    list-style-type: disc;
+    padding-left: 20px;
+}
+
+.text-description ul li {
+    margin-bottom: 12px;
+}
+
+.text-description strong {
+    color: #8B4513;
+}

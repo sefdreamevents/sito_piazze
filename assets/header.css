@@ -1,0 +1,58 @@
+/* common header styles */
+.navbar {
+    width: 100%;
+    background-color: #F5E6D3; 
+    padding: 15px 0;
+    z-index: 10;
+    border-bottom: 1px solid rgba(139, 69, 19, 0.1);
+}
+
+.content-limit {
+    max-width: 1300px;
+    margin: 0 auto;
+    width: 90%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo h1 {
+    font-family: 'Cinzel', serif;
+    font-size: 1.4rem;
+    line-height: 1.1;
+    color: #8B4513;
+    font-weight: 700;
+    margin: 0;
+}
+
+.logo span {
+    font-size: 1.6rem;
+    display: inline-block;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+    margin: 0;
+    padding: 0;
+}
+
+nav ul li {
+    display: flex;
+    align-items: center;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: #B87333;
+    font-size: 0.95rem;
+    font-weight: 600;
+    text-transform: capitalize;
+    transition: color 0.3s ease;
+    background: transparent; /* Explicit reset */
+}
+
+nav ul li a:hover {
+    color: #8B4513;
+}
